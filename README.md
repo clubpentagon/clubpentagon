@@ -32,4 +32,4 @@
   <br>
 </details>
 
-  <p align="center"><img src="https://i.postimg.cc/pXXgh4Xf/3689EF45-FF9D-401C-89DF-56ABEC5300D5.png" width="550">
+  <p align="center"><img src="https://i.postimg.cc/ZqL5hb5N/BF62334E-C45B-4E89-B226-39C01A0C6A11.png" width="550">
